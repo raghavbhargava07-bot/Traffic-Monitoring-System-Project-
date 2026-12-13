@@ -1,0 +1,8 @@
+flask
+pandas
+gunicorn
+supabase
+pandas
+python-dotenv
+pyspark
+psycopg2-binary
